@@ -726,3 +726,13 @@
 **Ja no inscrits** (1)
 
 - CAMPS ESTELA, RAMÓN (C.B.BANYOLES)
+
+## 2026-11-23
+
+**Altes** (1)
+
+- LIZANO ÁLQUEZAR, JUAN CARLOS (C.B.MOLLET)
+
+**Ja no inscrits** (1)
+
+- LIZIANO ÁLQUEZAR, JUAN CARLOS (C.B.MOLLET)
