@@ -736,3 +736,9 @@
 **Ja no inscrits** (1)
 
 - LIZIANO ÁLQUEZAR, JUAN CARLOS (C.B.MOLLET)
+
+## 2026-12-28
+
+**Altes** (1)
+
+- LOMEÑA LEÓN, SERGI (C.B.2000 CERDANYOLA)
